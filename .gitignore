@@ -18,13 +18,14 @@ env/
 *.sqlite3
 *.db-wal
 *.db-shm
+*.jpg
 
 # Employee images and face data
 assets/employees/
 employee_images/
 known_faces/
 face_data/
-
+employee_faces/
 # Logs
 logs/
 *.log
